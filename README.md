@@ -67,13 +67,22 @@ with:
 
 ---
 
+## A detailed step-by-step article breakdown of the project
+
+[how-to-build-an-application-with-aws-lambda](https://www.freecodecamp.org/news/how-to-build-an-application-with-aws-lambda/)
+
+
+---
+
+OR
+
 ## ⚡ Template Instructions
 
 - Click **"Use this template"** on the repository page to quickly start your own version.
 - Or fork this repository.
 
 ---
-Alternative to get started quickly use:
+An alternative to get started quickly is:
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/ijayhub/daily-quote-action)
 
